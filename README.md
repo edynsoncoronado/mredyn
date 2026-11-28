@@ -14,7 +14,7 @@ Publicada en https://edynsoncoronado.github.io/mredyn/
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321/mredyn/
+npm run dev -- --host 0.0.0.0   # http://localhost:4321/mredyn/
 npm run build    # genera dist/
 ```
 
