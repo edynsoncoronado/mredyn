@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Colores de la marca MrEdyn. Cambia estos valores para ajustar toda la web. */
+:root {
+  --bg: #f7f7f4;
+  --surface: #ffffff;
+  --ink: #14151a;
+  --muted: #5b5f6b;
+  --line: #e3e3dd;
+  --accent: #4f46e5;
+  --accent-ink: #ffffff;
+  --accent-soft: #eceafd;
+  --highlight: #f5b301;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1015;
+    --surface: #171821;
+    --ink: #f1f1f4;
+    --muted: #a3a6b4;
+    --line: #2a2c38;
+    --accent: #8b85ff;
+    --accent-ink: #0f1015;
+    --accent-soft: #23223a;
+    --highlight: #ffc933;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-highlight: var(--highlight);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}

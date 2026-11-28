@@ -14,9 +14,22 @@ Publicada en https://edynsoncoronado.github.io/mredyn/
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321/mredyn/
+npm run dev -- --host 0.0.0.0   # http://localhost:4321/mredyn/
 npm run build    # genera dist/
 ```
+
+## Desarrollo con Docker
+
+Solo necesitas Docker; no hace falta instalar Node.
+
+- **Con Docker Compose:** desde la raíz del repo ejecuta
+  `docker compose -f .devcontainer/docker-compose.yml up --build`
+  y abre http://localhost:4321/mredyn/. Los cambios en `src/` se ven al instante.
+- **Con VS Code:** instala la extensión *Dev Containers*, abre el repo y elige
+  **Reopen in Container**. El servidor arranca solo en el puerto 4321.
+
+Para agregar una dependencia dentro del contenedor:
+`docker compose -f .devcontainer/docker-compose.yml exec web npm install <paquete>`.
 
 ## Dónde cambiar cada cosa
 
